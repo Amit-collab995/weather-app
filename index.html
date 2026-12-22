@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Forecast App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <main class="container">
+        <header>
+            <h1>☀️ WeatherNow</h1>
+            <p>Check weather conditions anywhere in the world</p>
+        </header>
+
+        <form id="searchForm" class="search-box">
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter city name..."
+                autocomplete="off"
+                aria-label="Search city"
+            >
+            <button type="submit" id="searchBtn">Search</button>
+        </form>
+
+        <p id="message" class="message" role="status" aria-live="polite">
+            Search for a city to see its weather.
+        </p>
+
+        <section id="weatherSection" class="weather-section" hidden>
+
+            <div class="current-weather">
+                <div class="current-info">
+                    <p class="location-label">CURRENT WEATHER</p>
+                    <h2 id="cityName">City Name</h2>
+                    <p id="currentDate"></p>
+                    <div class="temperature">
+                        <span id="weatherIcon">☀️</span>
+                        <h1 id="temperature">--°C</h1>
+                    </div>
+                    <p id="description">Weather condition</p>
+                </div>
+
+                <div class="weather-details">
+                    <div class="detail">
+                        <span>💧</span>
+                        <div>
+                            <p>Humidity</p>
+                            <h3 id="humidity">--%</h3>
+                        </div>
+                    </div>
+
+                    <div class="detail">
+                        <span>💨</span>
+                        <div>
+                            <p>Wind Speed</p>
+                            <h3 id="windSpeed">-- km/h</h3>
+                        </div>
+                    </div>
+
+                    <div class="detail">
+                        <span>🌡️</span>
+                        <div>
+                            <p>Feels Like</p>
+                            <h3 id="feelsLike">--°C</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="forecast-heading">5-Day Forecast</h2>
+
+            <div id="forecastContainer" class="forecast-container"></div>
+        </section>
+
+        <footer>
+            Weather data provided by
+            <a href="https://open-meteo.com/" target="_blank" rel="noopener">
+                Open-Meteo
+            </a>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

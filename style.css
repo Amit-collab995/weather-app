@@ -1,0 +1,280 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #101d40, #263f75);
+    min-height: 100vh;
+    color: white;
+    padding: 40px 15px;
+}
+
+.container {
+    max-width: 850px;
+    margin: auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #c4d0e8;
+    font-size: 14px;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 15px;
+    border: 1px solid #52658c;
+    outline: none;
+    border-radius: 10px;
+    font-size: 15px;
+    background: #ffffff;
+    color: #222;
+}
+
+.search-box input:focus {
+    border-color: #60a5fa;
+    box-shadow: 0 0 0 3px #60a5fa33;
+}
+
+.search-box button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 10px;
+    background: #38bdf8;
+    color: #10213d;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-box button:hover {
+    background: #0ea5e9;
+    transform: translateY(-2px);
+}
+
+.search-box button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.message {
+    text-align: center;
+    color: #c4d0e8;
+    padding: 15px;
+    min-height: 50px;
+}
+
+.message.error {
+    color: #ffaaaa;
+}
+
+.message.success {
+    color: #86efac;
+}
+
+.weather-section {
+    margin-top: 20px;
+}
+
+.current-weather {
+    background: linear-gradient(135deg, #2563a6, #163c70);
+    padding: 30px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    box-shadow: 0 12px 35px #00000025;
+}
+
+.location-label {
+    font-size: 12px;
+    color: #b9dcff;
+    letter-spacing: 2px;
+}
+
+.current-info h2 {
+    font-size: 28px;
+    margin: 8px 0;
+}
+
+#currentDate {
+    color: #c4d0e8;
+    font-size: 13px;
+}
+
+.temperature {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.temperature span {
+    font-size: 55px;
+}
+
+.temperature h1 {
+    font-size: 55px;
+}
+
+#description {
+    color: #d5eaff;
+    font-size: 17px;
+}
+
+.weather-details {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.detail {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.detail > span {
+    font-size: 25px;
+}
+
+.detail p {
+    color: #c4d0e8;
+    font-size: 12px;
+}
+
+.detail h3 {
+    font-size: 16px;
+}
+
+.forecast-heading {
+    margin: 35px 0 18px;
+    font-size: 22px;
+}
+
+.forecast-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+}
+
+.forecast-card {
+    background: #ffffff15;
+    border: 1px solid #ffffff20;
+    padding: 20px 10px;
+    border-radius: 14px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.forecast-card:hover {
+    transform: translateY(-5px);
+    background: #ffffff25;
+}
+
+.forecast-card h3 {
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.forecast-card .icon {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.forecast-card .max-temp {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.forecast-card .min-temp {
+    color: #c4d0e8;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.forecast-card .rain {
+    color: #b9dcff;
+    font-size: 11px;
+    margin-top: 8px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #c4d0e8;
+    font-size: 12px;
+}
+
+footer a {
+    color: #7dd3fc;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 25px 12px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    .current-weather {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 22px;
+    }
+
+    .weather-details {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        width: 100%;
+    }
+
+    .forecast-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .forecast-card:last-child {
+        grid-column: span 2;
+    }
+
+    .temperature h1 {
+        font-size: 45px;
+    }
+
+    .temperature span {
+        font-size: 45px;
+    }
+}
+
+@media (max-width: 350px) {
+    .search-box button {
+        padding: 12px;
+    }
+
+    .weather-details {
+        grid-template-columns: 1fr;
+    }
+}
